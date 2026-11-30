@@ -34,6 +34,10 @@ body > main { flex: 1 0 auto; }
 a { color: inherit; }
 
 .section-shell { width: min(100% - 48px, 1200px); margin-inline: auto; }
+.privacy-policy { max-width: 800px; padding-block: 4rem 5rem; line-height: 1.7; }
+.privacy-policy h1 { font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1.08; margin-bottom: 1.25rem; }
+.privacy-policy p + p { margin-top: 1.25rem; }
+.privacy-policy .privacy-policy__date { margin-bottom: 2.5rem; }
 
 .site-header {
   position: relative;
